@@ -74,14 +74,13 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 2: Truth table – cross connection
 
-<img width="402" height="127" alt="Screenshot 2026-12-08 233039" src="https://github.com/user-attachments/assets/c849cab1-6e55-43c2-91e3-cbb5c1e81fd1" />
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |off |off |off |
+| 2 |off |on |on |
+| 3 |on |off |on |
+| 4 |on |on |off |
 
 ## SIMULATION USING PROTEUS
 
