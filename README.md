@@ -54,7 +54,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 1: Truth table – direct connection
 
-<img width="403" height="127" alt="Screenshot 2026-12-08 233025" src="https://github.com/user-attachments/assets/11500660-096a-49ca-bbd1-d19f688318bb" />
+ <img width="403" height="127" alt="Screenshot 2026-12-08 233025" src="https://github.com/user-attachments/assets/11500660-096a-49ca-bbd1-d19f688318bb" />
 
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
