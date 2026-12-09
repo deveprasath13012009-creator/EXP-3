@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |k.devaprasth | **Reg. No.:** |26005902 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |25/11/2026 | **Batch / Section:** |19EEE305 |
 
 ---
 
